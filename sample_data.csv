@@ -1,0 +1,11 @@
+ID,Name,Email,Age,JoinDate,Department
+1,John Doe,john@example.com,28,2023-01-15,Sales
+2,Jane Smith,jane.smith@test.co,34,2023-02-20,Marketing
+3,Bob Johnson,bob@example,45,2023-03-10,IT
+4,Alice Brown,,29,2023-04-05,HR
+5,John Doe,john@example.com,28,2023-01-15,Sales
+6,,mike@test.com,31,2023-05-12,IT
+7,Sarah Wilson,sarah.w@example.com,150,2023-06-18,Finance
+8,Tom Davis,tom@example.com,42,2023-07-22,
+9,Emily White,emily@test.com,27,2023-08-30,Marketing
+10,David Lee,david.lee@example.com,33,2023-09-14,IT
